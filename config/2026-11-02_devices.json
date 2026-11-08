@@ -1,0 +1,270 @@
+{
+  "drvSd": {
+    "identity": {
+      "appName": "TEST Drivers Window Shade Controller",
+      "sourceId": "drvSd",
+      "deviceId": "71886986-da3d-4706-8799-1cf032dc649c",
+      "ipAddress": "192.168.1.133"
+    },
+    "dashboardPage": "",
+    "registration": {
+      "accepted": true,
+      "acceptedDate": "2026-09-10T14:14:52.264Z"
+    },
+    "heartbeat": {
+      "lastHeartbeat": 1793667231805
+    },
+    "heartbeatMonitoring": {
+      "enabled": true,
+      "interval": 60000,
+      "timeout": 180000,
+      "online": true,
+      "missedHeartbeats": 0,
+      "lastAlertTime": 0,
+      "initialized": true,
+      "offlineSince": 0
+    },
+    "state": {},
+    "stats": {},
+    "pageId": "drvShade",
+    "pageName": "Drivers Window Shade",
+    "uiId": "a7911ae80808578f"
+  },
+  "wsSd": {
+    "identity": {
+      "appName": "TEST Windshield Shade Controller",
+      "sourceId": "wsSd",
+      "deviceId": "17296970-d0ad-4897-84ad-5ee036224a51",
+      "ipAddress": "192.168.1.135"
+    },
+    "dashboardPage": "",
+    "registration": {
+      "accepted": true,
+      "acceptedDate": "2026-09-10T15:22:35.360Z"
+    },
+    "heartbeat": {
+      "lastHeartbeat": 1793667246661
+    },
+    "heartbeatMonitoring": {
+      "enabled": true,
+      "interval": 60000,
+      "timeout": 180000,
+      "online": true,
+      "missedHeartbeats": 0,
+      "lastAlertTime": 0,
+      "initialized": true,
+      "offlineSince": 0
+    },
+    "state": {},
+    "stats": {},
+    "pageId": "wshdShade",
+    "pageName": "Windshield Shade",
+    "uiId": "4170a3fa4d67923f"
+  },
+  "gps": {
+    "identity": {
+      "appName": "TEST GPS Controller",
+      "sourceId": "gps",
+      "deviceId": "1ab1b38e-1f9d-4b69-ae80-fc77cb7ead99",
+      "ipAddress": "192.168.1.138"
+    },
+    "dashboardPage": "",
+    "registration": {
+      "accepted": true,
+      "acceptedDate": "2026-09-11T00:13:00.906Z"
+    },
+    "heartbeat": {
+      "lastHeartbeat": 1793667232839
+    },
+    "heartbeatMonitoring": {
+      "enabled": true,
+      "interval": 60000,
+      "timeout": 180000,
+      "online": true,
+      "missedHeartbeats": 0,
+      "lastAlertTime": 0,
+      "initialized": true,
+      "offlineSince": 0
+    },
+    "state": {
+      "sourceId": "gps",
+      "bootTime": 1793154502,
+      "position": {
+        "latitude": 31.68744683,
+        "longitude": -110.3551692
+      },
+      "fix": {
+        "valid": true,
+        "ageMs": 501
+      },
+      "motion": {
+        "speedKph": 0,
+        "courseDeg": 271.12
+      },
+      "altitude": {
+        "meters": 1347.7
+      },
+      "quality": {
+        "satellites": 12,
+        "hdop": 0.53
+      },
+      "utc": {
+        "year": 2026,
+        "month": 11,
+        "day": 3,
+        "hour": 0,
+        "minute": 54,
+        "second": 33
+      }
+    },
+    "stats": {},
+    "pageId": "GPS",
+    "data": {
+      "timestamp": {
+        "year": 2026,
+        "month": 9,
+        "day": 28,
+        "hour": 20,
+        "minute": 15,
+        "second": 28
+      },
+      "position": {
+        "latitude": 31.68746217,
+        "longitude": -110.3551782
+      },
+      "motion": {
+        "speedKph": 0.1,
+        "courseDeg": 0
+      },
+      "altitude": {
+        "meters": 1344.4
+      },
+      "fix": {
+        "valid": true,
+        "ageMs": 834
+      },
+      "quality": {
+        "satellites": 12,
+        "hdop": 0.61
+      }
+    },
+    "pageName": "GPS",
+    "uiId": "634d105249078f87"
+  },
+  "psSd": {
+    "identity": {
+      "appName": "TEST Passenger Window Shade Controller",
+      "sourceId": "psSd",
+      "deviceId": "3b9eed10-60f3-47f6-8169-eb0ff465a685",
+      "ipAddress": "192.168.1.134"
+    },
+    "dashboardPage": "",
+    "registration": {
+      "accepted": true,
+      "acceptedDate": "2026-09-19T17:12:44.743Z"
+    },
+    "heartbeat": {
+      "lastHeartbeat": 1793667236068
+    },
+    "heartbeatMonitoring": {
+      "enabled": true,
+      "interval": 60000,
+      "timeout": 180000,
+      "online": true,
+      "missedHeartbeats": 0,
+      "lastAlertTime": 0,
+      "initialized": true,
+      "offlineSince": 0
+    },
+    "state": {},
+    "stats": {},
+    "pageId": "passShade",
+    "pageName": "Passenger Shade",
+    "uiId": "ff8bb69331e7d834"
+  },
+  "roSys": {
+    "identity": {
+      "appName": "TEST RO Controller",
+      "sourceId": "roSys",
+      "deviceId": "9ad19fc4-681b-4965-9062-7bbc25070359",
+      "ipAddress": "192.168.1.132"
+    },
+    "dashboardPage": "",
+    "registration": {
+      "accepted": true,
+      "acceptedDate": "2026-10-05T19:24:47.549Z"
+    },
+    "heartbeat": {
+      "lastHeartbeat": 1793667000429
+    },
+    "heartbeatMonitoring": {
+      "enabled": true,
+      "interval": 60000,
+      "timeout": 180000,
+      "online": false,
+      "missedHeartbeats": 4,
+      "lastAlertTime": 0,
+      "initialized": true,
+      "offlineSince": 1793667182835
+    },
+    "state": {},
+    "stats": {},
+    "pageId": "RO_Sys",
+    "pageName": "RO System",
+    "uiId": "c7e347a655eb25aa"
+  },
+  "ACTUATOR": {
+    "identity": {
+      "appName": "TEST 75 Amp Charger Solenoid Actuator",
+      "sourceId": "ACTUATOR",
+      "deviceId": "a7b0384d-0ff1-4465-b2e9-290c5fe1b6d0",
+      "ipAddress": "192.168.1.144"
+    },
+    "dashboardPage": "",
+    "registration": {
+      "accepted": false,
+      "acceptedDate": null
+    },
+    "heartbeat": {
+      "lastHeartbeat": 0
+    },
+    "heartbeatMonitoring": {
+      "enabled": true,
+      "interval": 60000,
+      "timeout": 180000,
+      "online": false,
+      "missedHeartbeats": 0,
+      "lastAlertTime": 0
+    },
+    "state": {},
+    "stats": {},
+    "pageId": "ACTUATOR"
+  },
+  "actuator": {
+    "identity": {
+      "appName": "TEST 75 Amp Charger Solenoid Actuator",
+      "sourceId": "actuator",
+      "deviceId": "a7b0384d-0ff1-4465-b2e9-290c5fe1b6d0",
+      "ipAddress": "192.168.1.144"
+    },
+    "dashboardPage": "",
+    "registration": {
+      "accepted": false,
+      "acceptedDate": null
+    },
+    "heartbeat": {
+      "lastHeartbeat": 0
+    },
+    "heartbeatMonitoring": {
+      "enabled": true,
+      "interval": 60000,
+      "timeout": 180000,
+      "online": false,
+      "missedHeartbeats": 0,
+      "lastAlertTime": 0
+    },
+    "state": {},
+    "stats": {},
+    "pageId": "ACTUATOR"
+  }
+}

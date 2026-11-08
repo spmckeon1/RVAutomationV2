@@ -75,5 +75,19 @@
     "path": "/services",
     "type": "service",
     "owner": "Administration"
+  },
+  {
+    "id": "c7e347a655eb25aa",
+    "name": "RO System",
+    "path": "/roSystem",
+    "type": "device",
+    "owner": "RO System"
+  },
+  {
+    "id": "f0f2c40ca8572c62",
+    "name": "75 Amp Charger",
+    "path": "/75AmpCharger",
+    "type": "device",
+    "owner": "75 Amp Charger"
   }
 ]

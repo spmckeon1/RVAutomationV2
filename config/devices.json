@@ -12,7 +12,7 @@
       "acceptedDate": "2026-09-10T14:14:52.264Z"
     },
     "heartbeat": {
-      "lastHeartbeat": 1794151436179
+      "lastHeartbeat": 1796225360254
     },
     "heartbeatMonitoring": {
       "enabled": true,
@@ -43,7 +43,7 @@
       "acceptedDate": "2026-09-10T15:22:35.360Z"
     },
     "heartbeat": {
-      "lastHeartbeat": 1794151382962
+      "lastHeartbeat": 1796225367521
     },
     "heartbeatMonitoring": {
       "enabled": true,
@@ -74,7 +74,7 @@
       "acceptedDate": "2026-09-11T00:13:00.906Z"
     },
     "heartbeat": {
-      "lastHeartbeat": 1794151425077
+      "lastHeartbeat": 1796225382254
     },
     "heartbeatMonitoring": {
       "enabled": true,
@@ -88,33 +88,33 @@
     },
     "state": {
       "sourceId": "gps",
-      "bootTime": 1793154502,
+      "bootTime": 1795110456,
       "position": {
-        "latitude": 31.68745283,
-        "longitude": -110.3551557
+        "latitude": 31.68745167,
+        "longitude": -110.3551683
       },
       "fix": {
         "valid": true,
-        "ageMs": 905
+        "ageMs": 31
       },
       "motion": {
-        "speedKph": 0.1,
-        "courseDeg": 320.08
+        "speedKph": 0,
+        "courseDeg": 135
       },
       "altitude": {
-        "meters": 1349.1
+        "meters": 1336.9
       },
       "quality": {
         "satellites": 12,
-        "hdop": 0.56
+        "hdop": 0.61
       },
       "utc": {
         "year": 2026,
-        "month": 11,
-        "day": 8,
+        "month": 12,
+        "day": 2,
         "hour": 15,
-        "minute": 23,
-        "second": 59
+        "minute": 29,
+        "second": 43
       }
     },
     "stats": {},
@@ -164,7 +164,7 @@
       "acceptedDate": "2026-09-19T17:12:44.743Z"
     },
     "heartbeat": {
-      "lastHeartbeat": 1794151440050
+      "lastHeartbeat": 1796225383085
     },
     "heartbeatMonitoring": {
       "enabled": true,
@@ -195,7 +195,7 @@
       "acceptedDate": "2026-10-05T19:24:47.549Z"
     },
     "heartbeat": {
-      "lastHeartbeat": 1794151440453
+      "lastHeartbeat": 1796225327632
     },
     "heartbeatMonitoring": {
       "enabled": true,
@@ -213,10 +213,10 @@
     "pageName": "RO System",
     "uiId": "c7e347a655eb25aa"
   },
-  "actuator": {
+  "charger": {
     "identity": {
       "appName": "TEST 75 Amp Charger Solenoid Actuator",
-      "sourceId": "actuator",
+      "sourceId": "charger",
       "deviceId": "a7b0384d-0ff1-4465-b2e9-290c5fe1b6d0",
       "ipAddress": "192.168.1.144"
     },
@@ -226,7 +226,7 @@
       "acceptedDate": "2026-11-03T01:10:14.329Z"
     },
     "heartbeat": {
-      "lastHeartbeat": 1794151374365
+      "lastHeartbeat": 1796225339463
     },
     "heartbeatMonitoring": {
       "enabled": true,
